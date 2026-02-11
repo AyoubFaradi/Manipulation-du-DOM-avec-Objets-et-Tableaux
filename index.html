@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <title>TP 2 JavaScript</title>
+</head>
+<body>
+
+<h1>Gestion des éléments</h1>
+
+<fieldset>
+  <legend>Informations de l'élément</legend>
+
+  <label>Nom :</label>
+  <input type="text" id="nom"><br><br>
+
+  <label>Prix :</label>
+  <input type="number" id="prix"><br><br>
+
+  <label>Quantité :</label>
+  <input type="number" id="quantite"><br><br>
+
+  <button onclick="ajouterElement()">Ajouter</button>
+</fieldset>
+
+<br><br>
+
+<table border="1" id="tableElements">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nom</th>
+      <th>Prix</th>
+      <th>Quantité</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr data-id="1">
+      <td>1</td><td>Clavier</td><td>150</td><td>2</td>
+      <td>
+        <button onclick="modifierElement(1)">Modifier</button>
+        <button onclick="enregistrerElement(1)" style="display:none;">Enregistrer</button>
+        <button onclick="supprimerElement(1)">Supprimer</button>
+      </td>
+    </tr>
+
+    <tr data-id="2">
+      <td>2</td><td>Souris</td><td>80</td><td>3</td>
+      <td>
+        <button onclick="modifierElement(2)">Modifier</button>
+        <button onclick="enregistrerElement(2)" style="display:none;">Enregistrer</button>
+        <button onclick="supprimerElement(2)">Supprimer</button>
+      </td>
+    </tr>
+
+    <tr data-id="3">
+      <td>3</td><td>Écran</td><td>1200</td><td>1</td>
+      <td>
+        <button onclick="modifierElement(3)">Modifier</button>
+        <button onclick="enregistrerElement(3)" style="display:none;">Enregistrer</button>
+        <button onclick="supprimerElement(3)">Supprimer</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
+<p>Total : <span id="total">0</span></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
